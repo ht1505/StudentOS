@@ -1,0 +1,21 @@
+{
+  "name": "studentos-ai",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "find src -name '*.js' -exec node --check {} +"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.17.1"
+  }
+}
